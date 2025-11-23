@@ -1,0 +1,5 @@
+Antes de ejecutar el script de predicción de salarios, cambiar la ruta de la línea 59 a donde este la carpeta de "DATOS".
+
+Ejemplo:
+
+df = pd.read_csv("C:/Users/HP/Documents/UNIVERSIDAD/NOVENO SEMESTRE/CIENCIA DE LOS DATOS/SEGUNDO PARCIAL/PROYECTO/DATOS/Salary_Data.csv")
